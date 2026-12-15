@@ -183,18 +183,44 @@
     "IP_CARD_URL": "https://github.com/sysgo-embedded/riscv/blob/main/ipcard/pikeos.json",
     "IP_CARD_PDF_URL": "https://github.com/sysgo-embedded/riscv/blob/main/ipcard/pikeos.pdf"
   },
-  {
-    "Name": "XtratuM Hypervisor",
+    {
+    "Name": "XNG hypervisor CVA6 board support package (without H-extension)",
     "Category" : ["Software", "System Software"],
-    "URL": "",
+    "URL": "www.fentiss.com",
     "Project": "REBECCA",
-    "WI": [""],
+    "WI": ["T3.1"],
     "Partners": "FENTISS",
-    "Status": "",
-    "Description": "",
-    "License": "Others",
-    "Comment": "TBD",
-    "IP_CARD_URL": "https://github.com/pulp-unibo/ip-card/blob/main/examples/FENTISS_xng.json"
+    "Status": "Demonstrated",
+    "Description": "XNG (XtratuM Next Generation) is a type 1 hypervisor that allows different applications to share the same hardware platform through the isolation in time and space of their execution environments",
+    "License": "Propietary",
+    "Comment": "Proprietary. REBECCA Category 'Operating systems and applications SW'",
+    "IP_CARD_URL": "https://github.com/pulp-unibo/ip-card/blob/main/examples/FENTISS_REBECCA_-_XNG_hypervisor_CVA6_board_support_package_No_H_extension.pdf"
+  },
+    {
+    "Name": "Linux BSP for XNG for CVA6 processor based on the RISC-V architecture",
+    "Category" : ["Software", "System Software"],
+    "URL": "www.fentiss.com",
+    "Project": "REBECCA",
+    "WI": ["T3.1"],
+    "Partners": "FENTISS",
+    "Status": "Demonstrated",
+    "Description": "Linux Board Support Package (BSP) is aimed to be a general-purpose operating system to run in a partition over XNG.",
+    "License": "Propietary",
+    "Comment": "Proprietary. REBECCA Category 'Operating systems and applications SW'",
+    "IP_CARD_URL": "https://github.com/pulp-unibo/ip-card/blob/main/examples/FENTISS_REBECCA_-_XNG_hypervisor_CVA6_BSP_Linux_No_H_extension.pdf"
+  },
+    {
+    "Name": "XRE supporting partitions in C++ for XNG",
+    "Category" : ["Software", "System Software"],
+    "URL": "www.fentiss.com",
+    "Project": "REBECCA",
+    "WI": ["T3.1"],
+    "Partners": "FENTISS",
+    "Status": "Demonstrated",
+    "Description": "XRE has been evolved to support C++-based applications in a partition over XNG. This will allow C++-based applications to be executed as a bare metal application over the XNG software stack, leveraging the safety features that the hypervisor provides to the system",
+    "License": "Propietary",
+    "Comment": "Proprietary. REBECCA Category 'Operating systems and applications SW'",
+    "IP_CARD_URL": "https://github.com/pulp-unibo/ip-card/blob/main/examples/FENTISS_REBECCA_-_XNG_hypervisor_CVA6_BSP_C++_Partition_No_H_extension.pdf"
   },
   {
     "Name": "Kubernetes",
@@ -401,4 +427,3 @@
     "Comment": "TBD"
   }
 ]
-

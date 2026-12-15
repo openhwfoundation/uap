@@ -4,8 +4,8 @@
         "ipName": "XRE supporting partitions in C++ for XNG",
         "version": "1.5",
         "project": "REBECCA",
-        "workItem": "4.3",
-        "trl": "TRL-4",
+        "workItem": "3.1",
+        "trl": "TRL-5",
         "status": "Demonstrated",
         "license": "Proprietary",
         "ipType": {
@@ -34,9 +34,9 @@
         "architecture": "RISC-V",
         "processor": "CVA6",
         "isaExtension": "rv64imafdc_zicsr_zifencei_sv39",
-        "board": "U55C Alveo FPGA",
+        "board": "U55C Alveo FPGA / ALINX FGPA",
         "SOC": "NA",
-        "SWDependencies": "None",
+        "SWDependencies": "XNG",
         "requiresSpecializedTool": "No"
     },
     "interfaces": {
